@@ -1,0 +1,35 @@
+baseURL = "https://maryan2005.github.io/"
+locale = "en-us"
+title = "Task Tracker API Project"
+enableRobotsTXT = true
+
+[params]
+  description = "Documentation for the Task Tracker REST API, Docker deployment, and project development."
+  author = "Maryan Abdi"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+[menu]
+  [[menu.main]]
+    name = "Home"
+    pageRef = "/"
+    weight = 1
+  [[menu.main]]
+    name = "About"
+    pageRef = "/about"
+    weight = 2
+  [[menu.main]]
+    name = "Projects"
+    pageRef = "/projects"
+    weight = 3
+  [[menu.main]]
+    name = "API Tutorial"
+    pageRef = "/api-tutorial"
+    weight = 4
+  [[menu.main]]
+    name = "Deployment"
+    pageRef = "/deployment"
+    weight = 5
